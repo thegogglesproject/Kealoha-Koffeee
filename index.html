@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2e8428">
+  <meta name="description" content="Kealoha Koffee — coffee, matcha, and a little attitude. Coffee sourced from Santa Marta, Colombia.">
+  <title>Kealoha Koffee | Good coffee. Zero nonsense.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="leaf-strip" aria-hidden="true">✿　❧　✿　❧　✿　❧　✿　❧　✿</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Kealoha Koffee home">Kealoha <span>Koffee</span><i>☼</i></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#menu">The menu</a><a href="#story">Our roots</a><a href="#gallery">The vibe</a><a href="#contact">Say hi</a><a href="podcast.html">Podcast</a>
+    </nav>
+    <a class="header-cta" href="#menu">Get caffeinated <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">KEALOHA KOFFEE</p>
+        <h1>Coffee. From<br><em>Colombia.</em></h1>
+        <p class="hero-text">Long story. Literally.<br><br>We're Kealoha Koffee. Good coffee, questionable travel stories, and no need for a complicated introduction.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu <span>↓</span></a><a class="text-link" href="#story">Meet your coffee's origin ↗</a></div>
+      </div>
+      <div class="hero-art" aria-label="Tropical-inspired Kealoha Koffee artwork">
+        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cup"><div class="cup-lid"></div><div class="cup-logo">KK</div><div class="cup-sleeve"></div></div>
+        <span class="art-note note-one">a little extra ☺</span><span class="art-note note-two">100% main character energy</span>
+        <span class="flower flower-one">✿</span><span class="flower flower-two">✿</span>
+      </div>
+      <div class="hero-sticker">SIP<br>HAPPY<br>✳</div>
+    </section>
+
+    <div class="ticker" aria-label="Brand message"><span>CAFFEINE WITH CHARACTER</span><b>✳</b><span>NO BORING SIPS ALLOWED</span><b>✳</b><span>CAFFEINE WITH CHARACTER</span><b>✳</b></div>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE IMPORTANT STUFF</p><h2>The menu<span>.</span></h2></div>
+        <p>Made for your taste buds. And your personality. <br><small>Prices shown as provided in the menu design.</small></p>
+      </div>
+      <div class="menu-controls" role="group" aria-label="Filter menu">
+        <button class="filter active" data-filter="all">All the good stuff</button>
+        <button class="filter" data-filter="coffee">Coffee</button>
+        <button class="filter" data-filter="matcha">Matcha</button>
+        <button class="filter" data-filter="tea">Tea</button>
+        <button class="filter" data-filter="extras">Extras</button>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card featured" data-category="coffee"><div class="menu-card-top"><span class="menu-tag">CUSTOMER FAVORITE ENERGY</span><span class="price">$6.00</span></div><h3>Coffee bar cup</h3><p>Iced or hot coffee + DIY coffee bar. Your drink, your rules. We support a little customization era.</p></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span class="menu-tag">COFFEE</span><span class="price">$5.75</span></div><h3>Vanilla latte</h3><p>Sweet, smooth, and not here to complicate your day.</p></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span class="menu-tag">COFFEE</span><span class="price">$5.75</span></div><h3>Hazelnut latte</h3><p>Nutty, cozy, and considerably more dependable than your group chat.</p></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span class="menu-tag">COFFEE</span><span class="price">$5.75</span></div><h3>Caramel latte</h3><p>A classic for a reason. No notes. Actually, one note: delicious.</p></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span class="menu-tag">COFFEE</span><span class="price">$5.00</span></div><h3>Hot / iced black coffee</h3><p>For the purists. Or the people who ran out of time. Either way, respect.</p></article>
+        <article class="menu-card" data-category="matcha"><div class="menu-card-top"><span class="menu-tag">MATCHA</span><span class="price">$6.00</span></div><h3>Iced matcha</h3><p>Green, gorgeous, and doing the absolute most (in a good way).</p></article>
+        <article class="menu-card" data-category="matcha"><div class="menu-card-top"><span class="menu-tag">MATCHA</span><span class="price">$6.00</span></div><h3>Vanilla matcha latte</h3><p>Earthy matcha meets a little sweet-talk. It's a thing.</p></article>
+        <article class="menu-card highlight" data-category="matcha"><div class="menu-card-top"><span class="menu-tag">THE FUN ONE</span><span class="price">$7.00</span></div><h3>Banana dream matcha latte</h3><p>Banana. Matcha. Dreamy behavior. You didn't hear it from us, but this one has main-character potential.</p></article>
+        <article class="menu-card" data-category="tea"><div class="menu-card-top"><span class="menu-tag">TEA</span><span class="price">$5.00</span></div><h3>Iced hibiscus tea</h3><p>A bright, refreshing little reset. Hydration's cooler cousin.</p></article>
+      </div>
+      <div class="extras-bar" data-category="extras"><div><span class="eyebrow">MAKE IT YOURS</span><h3>The little extras</h3></div><p>Add frozen shot of espresso <strong>$1.00</strong></p><p>Add syrup <strong>$0.50</strong></p></div>
+      <p class="menu-footnote">A note from the coffee corner: availability and customizations may vary. Ask us before making big plans around your caffeine.</p>
+    </section>
+
+    <section class="origin-section" id="story">
+      <div class="origin-art"><div class="origin-frame"><span class="map-pin">✳</span><span class="map-label">SANTA MARTA<br>COLOMBIA</span><div class="map-shape">✺</div></div><span class="origin-caption">A little piece of Colombia in every cup.</span></div>
+      <div class="origin-copy"><p class="eyebrow">ROOTED SOMEWHERE BEAUTIFUL</p><h2>We took the<br><em>scenic route.</em></h2><p>When I was 17, I brought coffee back by hand from Colombia.</p><p>During a 7.1 earthquake.</p><p>Most people come home with a souvenir. I came home with coffee and a story that's difficult to fit on a postcard.</p><p>That little trip became part of the reason Kealoha Koffee exists.</p><p>So yes, our coffee has been through a lot. Hopefully your morning is a little less eventful.</p><a class="text-link" href="#contact">Ask us about our coffee ↗</a></div>
+    </section>
+
+    <section class="vibe-section section-pad" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">THE KEALOHA MOOD</p><h2>A little more <em>vibe.</em></h2></div><p>Bright colors. Tropical details. Coffee worth getting out of bed for.</p></div>
+      <div class="vibe-grid">
+        <div class="vibe-tile tile-pink"><span>01 / THE LOOK</span><strong>Pretty in pink.<br>Obviously.</strong><b>✿</b></div>
+        <div class="vibe-tile tile-green"><span>02 / THE FEELING</span><strong>Fresh energy.<br>Zero beige vibes.</strong><b>☼</b></div>
+        <div class="vibe-tile tile-yellow"><span>03 / THE PRIORITY</span><strong>First coffee.<br>Then everything else.</strong><b>♡</b></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">WE'RE PRETTY EASY TO REACH</p><h2>Have a question?<br><em>We've got ears.</em></h2><p>Pop-up updates, coffee questions, or just want to say hi? Slide into the inbox. We promise we're nicer than this website sounds.</p></div>
+      <div class="contact-card"><p class="contact-label">SAY HELLO</p><a href="mailto:Kealoha_koffee@support.com">Kealoha_koffee@support.com ↗</a><div class="contact-divider"></div><p class="contact-label">FOLLOW THE COFFEE TRAIL</p><a href="https://www.instagram.com/kealohakoffee/" target="_blank" rel="noreferrer">Instagram @kealohakoffee ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook · Kealoha Koffee ↗</a><p class="contact-note">TikTok: Kealohakoffee :)</p></div>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#home">Kealoha <span>Koffee</span><i>☼</i></a><p>Good coffee. Good people. Mildly dramatic caffeine opinions.</p><a href="podcast.html">Podcast ↗</a><a href="#home">Back to top ↑</a></footer>
+  <div class="leaf-strip bottom" aria-hidden="true">✿　❧　✿　❧　✿　❧　✿　❧　✿</div>
+  <script src="script.js"></script>
+</body>
+</html>
